@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen Deals | Your Future Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --brand-color: #6366f1; --dark-bg: #0f172a; }
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        
+        /* Glassmorphism Header */
+        .navbar { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border-bottom: 1px solid #e2e8f0; }
+        .brand-logo { font-weight: 800; color: var(--brand-color) !important; font-size: 1.5rem; letter-spacing: -1px; }
+
+        /* Hero Section */
+        .hero-v2 { background: var(--dark-bg); color: white; padding: 80px 0; border-radius: 0 0 50px 50px; }
+        .promo-tag { background: rgba(99, 101, 241, 0.2); color: #818cf8; padding: 5px 15px; border-radius: 20px; font-size: 14px; font-weight: 600; }
+
+        /* Modern Product Card */
+        .product-card { border: none; border-radius: 20px; background: #fff; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .product-card:hover { transform: translateY(-12px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
+        .img-container { padding: 20px; background: #f1f5f9; border-radius: 20px; margin: 10px; }
+        .buy-btn { background: var(--dark-bg); color: white; border-radius: 12px; padding: 12px; width: 100%; border: none; font-weight: 600; }
+        .buy-btn:hover { background: var(--brand-color); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand brand-logo" href="#">NEXTGEN<span class="text-dark">DEALS</span></a>
+            <div class="ms-auto"><i class="fa-solid fa-cart-shopping fs-5"></i></div>
+        </div>
+    </nav>
+
+    <header class="hero-v2 text-center">
+        <div class="container">
+            <span class="promo-tag mb-3 d-inline-block">UP TO 40% OFF THIS WEEK</span>
+            <h1 class="display-5 fw-bold mb-3">The Future of Shopping is Here.</h1>
+            <p class="text-secondary">Curated high-quality products from top global brands.</p>
+        </div>
+    </header>
+
+    <div class="container mt-n5" style="margin-top: -40px;">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=500&q=80" class="card-img-top rounded-3" alt="Tech">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">UltraBook Pro M3</h5>
+                        <p class="text-muted small">Best for developers and creative professionals.</p>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="h5 mb-0 fw-bold">$1,299</span>
+                            <span class="text-success small fw-bold"><i class="fa-solid fa-bolt"></i> In Stock</span>
+                        </div>
+                        <button class="buy-btn" onclick="window.location.href='YOUR_AFFILIATE_LINK_HERE'">View Details</button>
+                    </div>
+                </div>
+            </div>
+            
+            </div>
+    </div>
+
+    <footer class="py-5 text-center mt-5">
+        <p class="text-muted small">Powered by NextGen Infrastructure &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
